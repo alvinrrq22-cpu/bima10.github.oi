@@ -1,34 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <!-- Required meta tags -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-    <!-- Bootstrap CSS -->
+    <title>Portofolio | Bima Pratama</title>
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl"
-      crossorigin="anonymous"
     />
 
-    <!-- Bootstrap Icons -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.0/font/bootstrap-icons.css"
-    />
-
-    <!-- Custom CSS -->
+    <!-- My CSS -->
+    <!-- Pastikan file style.css Anda memiliki definisi untuk .bg-brown, .border-brown, dan .btn-brown -->
     <link rel="stylesheet" href="style.css" />
 
-    <title>My Portfolio | Alvin Rahman Dikri</title>
+    <style>
+      /* Tambahan CSS internal untuk memastikan warna gelombang baru terlihat */
+      .jumbotron {
+        /* Warna latar belakang coklat tua untuk Jumbotron agar menyatu dengan gambar gelombang */
+        background-color: #4a2c2a;
+        color: white; /* Mengubah teks Jumbotron menjadi putih agar kontras */
+        padding-top: 6rem;
+      }
+
+      /* Mengubah warna border thumbnail di Jumbotron */
+      .jumbotron .img-thumbnail {
+        border-color: #ffffff; /* Ubah ke putih atau warna lain yang kontras */
+      }
+    </style>
   </head>
   <body id="home">
     <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm fixed-top">
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-brown fixed-top shadow-sm"
+    >
       <div class="container">
-        <a class="navbar-brand" href="#">Alvin Rahman Dikri</a>
+        <a class="navbar-brand fw-bold" href="#">Bima Pratama</a>
         <button
           class="navbar-toggler"
           type="button"
@@ -43,7 +49,9 @@
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="#home">Home</a>
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
             </li>
             <li class="nav-item">
               <a class="nav-link" href="#about">About</a>
@@ -58,127 +66,110 @@
         </div>
       </div>
     </nav>
-    <!-- Akhir Navbar -->
+    <!-- akhir navbar -->
 
-    <!-- Jumbotron / Hero Section -->
+    <!-- Jumbotron -->
     <section class="jumbotron text-center">
+      <!-- Pastikan path gambar Anda benar -->
       <img
-        src="img/img.jpg"
-        alt="Sandhika Galih"
+        src="img/bima.jpeg"
+        alt="Bima Pratama"
         width="200"
         class="rounded-circle img-thumbnail"
       />
-      <h1 class="display-4">Alvin Rahman Dikri</h1>
-      <p class="lead">Lecturer | Content Creator</p>
+      <h1 class="display-4 fw-bold mt-2">Bima Pratama</h1>
+      <p class="lead">Student | Good People</p>
 
-      <!-- SVG Wave White -->
+      <!-- DESAIN GELOMBANG BARU (Coklat Tua ke Putih) -->
+      <!-- 'fill="#ffffff"' membuat gelombang berwarna putih, menyatu dengan section 'About' -->
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
         <path
           fill="#ffffff"
           fill-opacity="1"
-          d="M0,128L48,149.3C96,171,192,213,288,224C384,235,480,213,576,181.3C672,149,768,107,864,106.7C960,107,1056,149,1152,154.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+          d="M0,64L48,80C96,96,192,128,288,128C384,128,480,96,576,90.7C672,85,768,107,864,122.7C960,139,1056,149,1152,138.7C1248,128,1344,96,1392,80L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
         ></path>
       </svg>
     </section>
-    <!-- Akhir Jumbotron -->
+    <!-- akhir Jumbotron -->
 
     <!-- About -->
     <section id="about">
       <div class="container">
         <div class="row text-center mb-3">
           <div class="col">
-            <h2>About Me</h2>
+            <h2 class="fw-bold">About Me</h2>
           </div>
         </div>
         <div class="row justify-content-center fs-5 text-center">
           <div class="col-md-4">
             <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae
-              incidunt, alias veritatis harum ex animi distinctio obcaecati
-              voluptatem illum unde?
+              Assalamualaikum nama saya Bima pratama saya kelas 11 rpl 3 absen
+              saya kelahiran Malang tanggal 23 bulan april 2010 hobi saya
+              bermain sepak bola dan bermain game asal sekolah saya smpi
+              darusaadah al islamy
             </p>
           </div>
           <div class="col-md-4">
-            <p>
-              Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas
-              facilis veritatis, vel at ad ex corporis est quas accusamus. Quos
-              inventore mollitia exercitationem laboriosam ducimus.
-            </p>
+            <p>saya suka sepak bola sama main game saya agak kepaksa karna</p>
           </div>
         </div>
       </div>
 
-      <!-- SVG Wave Light Blue -->
+      <!-- DESAIN GELOMBANG (Transisi dari Putih ke Abu-abu Muda Seksi Projects) -->
+      <!-- fill="#f4efe9" disesuaikan dengan warna background seksi projects jika ada di CSS Anda -->
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
         <path
-          fill="#e2edff"
+          fill="#f4efe9"
           fill-opacity="1"
-          d="M0,96L48,122.7C96,149,192,203,288,192C384,181,480,107,576,90.7C672,75,768,117,864,144C960,171,1056,181,1152,165.3C1248,149,1344,107,1392,85.3L1440,64L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+          d="M0,192L48,202.7C96,213,192,235,288,256C384,277,480,299,576,282.7C672,267,768,213,864,181.3C960,149,1056,139,1152,133.3C1248,128,1344,128,1392,128L1440,128L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
         ></path>
       </svg>
     </section>
     <!-- Akhir About -->
 
-    <!-- Projects -->
+    <!-- Project -->
     <section id="projects">
       <div class="container">
         <div class="row text-center mb-3">
           <div class="col">
-            <h2>My Projects</h2>
+            <h2 class="fw-bold">My Projects</h2>
           </div>
         </div>
         <div class="row justify-content-center">
           <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/1.jpg" class="card-img-top" alt="Project 1" />
+            <div class="card shadow-sm">
+              <img
+                src="img/sertifikat.jpeg"
+                class="card-img-top"
+                alt="Project 1"
+              />
               <div class="card-body">
                 <p class="card-text">
-                  Some quick example text to build on the card title and make up the
-                  bulk of the card's content.
+                  itu bukan hobi sih cuma prestasi tapi saya bangga karna itu
+                  prestasi saya
                 </p>
               </div>
             </div>
           </div>
           <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/2.jpg" class="card-img-top" alt="Project 2" />
+            <div class="card shadow-sm">
+              <img src="img/2.jpeg" class="card-img-top" alt="Project 2" />
               <div class="card-body">
                 <p class="card-text">
-                  Some quick example text to build on the card title and make up the
-                  bulk of the card's content.
+                  ini juga prestasi saya saat smp dulu saya mengikuti lomba
+                  pencak silat di politeknik negeri malang saya menjuarai
+                  perlombaan tersebut dan saya juara 2
                 </p>
               </div>
             </div>
           </div>
           <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/3.jpg" class="card-img-top" alt="Project 3" />
+            <div class="card shadow-sm">
+              <img src="img/3.jpeg" class="card-img-top" alt="Project 3" />
               <div class="card-body">
                 <p class="card-text">
-                  Some quick example text to build on the card title and make up the
-                  bulk of the card's content.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/4.jpg" class="card-img-top" alt="Project 4" />
-              <div class="card-body">
-                <p class="card-text">
-                  Some quick example text to build on the card title and make up the
-                  bulk of the card's content.
-                </p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/5.jpg" class="card-img-top" alt="Project 5" />
-              <div class="card-body">
-                <p class="card-text">
-                  Some quick example text to build on the card title and make up the
-                  bulk of the card's content.
+                  Sepak bola adalah hobi saya yang paling saya sukai dan saya
+                  juga mengikuti tournamen sepak bola di smp
                 </p>
               </div>
             </div>
@@ -186,23 +177,23 @@
         </div>
       </div>
 
-      <!-- SVG Wave White -->
+      <!-- DESAIN GELOMBANG (Transisi dari Abu-abu Muda kembali ke Putih Seksi Contact) -->
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
         <path
           fill="#ffffff"
           fill-opacity="1"
-          d="M0,192L48,176C96,160,192,128,288,138.7C384,149,480,203,576,213.3C672,224,768,192,864,165.3C960,139,1056,117,1152,128C1248,139,1344,181,1392,202.7L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+          d="M0,256L48,240C96,224,192,192,288,197.3C384,203,480,245,576,261.3C672,277,768,267,864,224C960,181,1056,107,1152,96C1248,85,1344,139,1392,165.3L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
         ></path>
       </svg>
     </section>
-    <!-- Akhir Projects -->
+    <!-- Akhir Project -->
 
     <!-- Contact -->
     <section id="contact">
       <div class="container">
         <div class="row text-center mb-3">
           <div class="col">
-            <h2>Contact Me</h2>
+            <h2 class="fw-bold">Contact Me</h2>
           </div>
         </div>
         <div class="row justify-content-center">
@@ -212,7 +203,7 @@
                 <label for="name" class="form-label">Nama Lengkap</label>
                 <input
                   type="text"
-                  class="form-field form-control"
+                  class="form-control"
                   id="name"
                   aria-describedby="name"
                 />
@@ -230,42 +221,36 @@
                 <label for="pesan" class="form-label">Pesan</label>
                 <textarea class="form-control" id="pesan" rows="3"></textarea>
               </div>
-              <button type="submit" class="btn btn-primary">Kirim</button>
+              <button type="submit" class="btn btn-brown text-white">
+                Kirim
+              </button>
             </form>
           </div>
         </div>
       </div>
 
-      <!-- SVG Wave Blue Footer -->
+      <!-- DESAIN GELOMBANG (Transisi Putih ke Coklat Tua Footer) -->
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
         <path
-          fill="#0d6efd"
+          fill="#4a2c2a"
           fill-opacity="1"
-          d="M0,128L48,149.3C96,171,192,213,288,224C384,235,480,213,576,181.3C672,149,768,107,864,106.7C960,107,1056,149,1152,154.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
+          d="M0,256L48,256C96,256,192,256,288,213.3C384,171,480,85,576,80C672,75,768,149,864,170.7C960,192,1056,160,1152,160C1248,160,1344,192,1392,208L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"
         ></path>
       </svg>
     </section>
     <!-- Akhir Contact -->
 
     <!-- Footer -->
-    <footer class="bg-primary text-white text-center pb-5">
+    <footer class="bg-brown-dark text-white text-center pb-5 pt-3">
       <p>
-        Created with <i class="bi bi-heart-fill text-danger"></i> by
-        <a
-          href="https://www.instagram.com/sandhikagalih/"
-          class="text-white fw-bold"
-          target="_blank"
-          >Sandhika Galih</a
+        Created with love by
+        <a href="https://www.instagram.com/_adr14aan" class="text-white fw-bold"
+          >Bima Pratamaw</a
         >
       </p>
     </footer>
     <!-- Akhir Footer -->
 
-    <!-- Option 1: Bootstrap Bundle with Popper -->
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-b5kHyXgcpbZJO/tY9Ul7kGkf1S0CWuKcCD38l8YkeH8z8QjE0GmW1gYU5S9FOnJ0"
-      crossorigin="anonymous"
-    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
