@@ -1,159 +1,55 @@
-/* ==========================================
-   PALET WARNA COKLAT (EARTHY COFFEE THEME)
-   ========================================== */
-:root {
-  --primary-brown: #6f4e37; /* Coklat Kopi (Tombol, Accent) */
-  --dark-brown: #4a2c2a; /* Coklat Tua (Jumbotron, Navbar, Footer) */
-  --light-brown: #e8d8c8; /* Coklat Muda / Latte */
-  --bg-cream: #f4efe9; /* Warna Krem Lembut (Projects Section) */
-  --text-dark: #2b1b17; /* Warna Teks Coklat Gelap */
-}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--ink:#29211f;--coffee:#56372d;--copper:#bd805b;--cream:#f5eee7;--paper:#fffdfa;--muted:#75665e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{margin:0;color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.8;background:var(--paper);overflow-x:hidden}
+h1,h2{font-family:'Playfair Display',Georgia,serif;letter-spacing:-.035em}
+h2{font-size:clamp(2.1rem,4vw,3.1rem);margin-bottom:2rem;position:relative}
+h2:after{content:"";display:block;width:58px;height:4px;border-radius:8px;background:var(--copper);margin:15px auto 0}
+.navbar{padding:1rem 0;background:rgba(41,33,31,.94)!important;backdrop-filter:blur(16px);box-shadow:0 8px 30px #1e120e18}
+.navbar-brand{font-weight:700;letter-spacing:-.03em}
+.navbar-brand:before{content:"✦";color:#e0ad89;margin-right:10px}
+.navbar-dark .navbar-nav .nav-link{color:#e9ddd5;padding:.55rem 1rem;transition:.2s}
+.navbar-dark .navbar-nav .nav-link:hover,.navbar-dark .navbar-nav .nav-link.active{color:#e6b28e}
+.jumbotron{position:relative;padding:10rem 1rem 0!important;color:white;background:radial-gradient(ellipse at 78% 20%,#815943 0,transparent 36%),linear-gradient(135deg,#211916 0%,#4b3027 55%,#76503c 100%);isolation:isolate;overflow:hidden}
+.jumbotron:before,.jumbotron:after{content:"";position:absolute;border:1px solid #ffffff18;border-radius:50%;z-index:-1}
+.jumbotron:before{width:480px;height:480px;right:-150px;top:100px;box-shadow:0 0 0 45px #ffffff08,0 0 0 95px #ffffff05}
+.jumbotron:after{width:260px;height:260px;left:-100px;top:190px}
+.jumbotron img.img-thumbnail{width:200px;height:200px;object-fit:cover;padding:6px;border:1px solid #ffffff80;background:#ffffff20;box-shadow:0 24px 65px #130b0870;position:relative}
+.jumbotron h1{font-size:clamp(3rem,8vw,5.8rem);margin-top:1.6rem!important;text-shadow:0 4px 22px #0003}
+.jumbotron p.lead{display:inline-block;color:#f0c7a8;letter-spacing:.16em;text-transform:uppercase;font-size:.88rem;font-weight:600;padding:.55rem 1.2rem;border:1px solid #ffffff30;border-radius:99px;background:#ffffff0c}
+.jumbotron svg,section svg{display:block;width:100%;height:auto;margin-bottom:-1px;position:relative}
+#about,#projects,#contact{padding-top:6rem}
+#about{background:var(--paper);position:relative}
+#about .row.justify-content-center{max-width:920px;margin-inline:auto}
+#about p{color:var(--muted);font-size:1.04rem;background:white;border:1px solid #eee4dc;border-radius:18px;padding:1.6rem;height:100%;box-shadow:0 12px 35px #4a302012}
+#projects{background:linear-gradient(145deg,#f5eee7,#efe3d8);position:relative}
+#projects .card{height:100%;border:1px solid #e9d9cc;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 12px 32px #4b302016!important;transition:transform .3s,box-shadow .3s}
+#projects .card:hover{transform:translateY(-9px);box-shadow:0 24px 48px #4b30202b!important}
+#projects .card-img-top{height:280px;width:100%;object-fit:cover;transition:transform .45s}
+#projects .card:hover .card-img-top{transform:scale(1.035)}
+#projects .card-body{padding:1.55rem 1.65rem;position:relative}
+#projects .card-body:before{content:"";display:block;width:35px;height:3px;background:var(--copper);border-radius:4px;margin-bottom:1rem}
+#projects .card-text{color:var(--muted);font-size:.98rem}
+#contact{background:var(--paper)}
+#contact form{background:white;border:1px solid #eee2d8;border-radius:24px;padding:clamp(1.5rem,4vw,2.8rem);box-shadow:0 18px 55px #4b302015}
+.form-label{font-weight:700;font-size:.9rem;color:#59443a}
+.form-control{border:1px solid #e5d8ce;border-radius:12px;padding:.85rem 1rem;background:#fdfbf9;transition:.2s}
+.form-control:focus{border-color:var(--copper);background:white;box-shadow:0 0 0 .22rem #bd805b20}
+.btn-brown{background:linear-gradient(135deg,#bd805b,#8b563d);border:0;border-radius:999px;padding:.78rem 2.2rem;font-weight:700;box-shadow:0 8px 20px #8b563d30;transition:.2s}
+.btn-brown:hover{background:#39251e;transform:translateY(-2px);box-shadow:0 12px 24px #39251e30}
+.bg-brown-dark{background:#29211f!important}
+footer{padding:1.7rem 1rem!important}
+footer p{margin:0;color:#e7d8cf;font-size:.92rem}
+footer a{text-decoration:none;color:#f1bd98!important}
+footer a:hover{color:white!important}
+@media(max-width:767px){.jumbotron{padding-top:8rem!important}.jumbotron img.img-thumbnail{width:158px;height:158px}.jumbotron h1{font-size:3rem}#about,#projects,#contact{padding-top:4rem}#projects .card-img-top{height:245px}.navbar{padding:.65rem 0}}
 
-/* Base Style */
-body {
-  color: var(--text-dark);
-  padding-top: 3.5rem; /* Menyesuaikan jarak tinggi navbar fixed */
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  background-color: #ffffff;
-}
-
-/* ==========================================
-   NAVBAR
-   ========================================== */
-.bg-brown {
-  background-color: var(--dark-brown) !important;
-}
-
-.navbar-brand {
-  letter-spacing: 0.5px;
-}
-
-.navbar-dark .navbar-nav .nav-link {
-  color: rgba(255, 255, 255, 0.85);
-  transition: color 0.3s ease;
-}
-
-.navbar-dark .navbar-nav .nav-link:hover,
-.navbar-dark .navbar-nav .nav-link.active {
-  color: var(--light-brown);
-}
-
-/* ==========================================
-   JUMBOTRON / HERO SECTION
-   ========================================== */
-.jumbotron {
-  padding-top: 5rem;
-  background-color: var(--dark-brown); /* Latar Belakang Coklat Tua */
-  color: #ffffff; /* Teks Putih agar Kontras */
-  position: relative;
-}
-
-.jumbotron img.img-thumbnail {
-  border: 4px solid #ffffff;
-  padding: 0;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-}
-
-.jumbotron h1 {
-  letter-spacing: 1px;
-}
-
-.jumbotron p.lead {
-  color: var(--light-brown);
-}
-
-/* kerapatan SVG Gelombang di bawah Jumbotron */
-.jumbotron svg,
-section svg {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin-bottom: -1px; /* Mencegah celah garis putih di bawah SVG */
-}
-
-/* ==========================================
-   ABOUT SECTION
-   ========================================== */
-#about {
-  padding-top: 3rem;
-  background-color: #ffffff;
-}
-
-/* ==========================================
-   PROJECTS SECTION
-   ========================================== */
-#projects {
-  padding-top: 3rem;
-  background-color: var(--bg-cream); /* Latar belakang Krem */
-}
-
-#projects .card {
-  border: none;
-  border-radius: 10px;
-  overflow: hidden;
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
-}
-
-#projects .card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(74, 44, 42, 0.15) !important;
-}
-
-/* ==========================================
-   CONTACT SECTION
-   ========================================== */
-#contact {
-  padding-top: 3rem;
-  background-color: #ffffff;
-}
-
-/* Form Controls Customization */
-.form-control {
-  border: 1px solid #d3c4b5;
-  border-radius: 8px;
-  padding: 0.75rem 1rem;
-}
-
-.form-control:focus {
-  border-color: var(--primary-brown);
-  box-shadow: 0 0 0 0.25rem rgba(111, 78, 55, 0.25);
-}
-
-.btn-brown {
-  background-color: var(--primary-brown);
-  border-color: var(--primary-brown);
-  border-radius: 8px;
-  padding: 0.6rem 2rem;
-  font-weight: 600;
-  transition: all 0.3s ease;
-}
-
-.btn-brown:hover {
-  background-color: var(--dark-brown);
-  border-color: var(--dark-brown);
-  color: #ffffff;
-}
-
-/* ==========================================
-   FOOTER
-   ========================================== */
-.bg-brown-dark {
-  background-color: var(--dark-brown) !important;
-}
-
-footer p {
-  margin-bottom: 0;
-  font-size: 0.95rem;
-}
-
-footer a {
-  text-decoration: none;
-  transition: opacity 0.3s ease;
-}
-
-footer a:hover {
-  opacity: 0.8;
-  text-decoration: underline;
-}
+/* V3 — editorial profile hero */
+.profile-hero{min-height:700px;padding:9rem 0 5rem!important;background:radial-gradient(circle at 78% 42%,#76503d 0,transparent 28%),linear-gradient(120deg,#201815 0%,#39251f 56%,#54392d 100%);position:relative;overflow:hidden}
+.profile-hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to right,black,transparent 90%);pointer-events:none}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:4rem;position:relative;z-index:1;max-width:1120px}
+.hero-copy{text-align:left;padding:1rem 0 2rem}.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#e6b995;font-size:.72rem;letter-spacing:.2em;font-weight:700;margin-bottom:2rem}.eyebrow-dot{width:7px;height:7px;border-radius:50%;background:#e6b995;box-shadow:0 0 0 5px #e6b99520}
+.hero-intro{font-size:1.2rem;color:#e7d4c7;margin:0 0 .3rem}.profile-hero h1{font-size:clamp(4rem,8vw,7.2rem);line-height:.98;letter-spacing:-.07em;margin:0 0 1.4rem!important}.profile-hero h1 em{font-weight:600;color:#d8a17c}.profile-hero .hero-role{border:0;background:none;padding:0;margin:0 0 1.2rem;color:#f0c6a6;font-size:1rem;letter-spacing:.08em;text-transform:uppercase}.hero-role span{padding:0 .6rem;color:#a98268}.hero-summary{max-width:430px;color:#d2c0b5;font-size:1.05rem;line-height:1.8;margin-bottom:2rem}.hero-actions{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}.hero-btn{border-radius:999px;padding:.85rem 1.35rem;font-weight:700;color:#39251f;box-shadow:0 10px 30px #10090630}.hero-btn span{margin-left:1.2rem}.hero-link{color:#f1d4bd;text-decoration:none;font-size:.9rem}.hero-link span{margin-left:.4rem}.hero-link:hover{color:white}.hero-meta{display:flex;align-items:center;gap:12px;color:#b99b88;font-size:.68rem;letter-spacing:.18em;margin-top:4rem}.hero-meta i{width:45px;height:1px;background:#98745e}
+.hero-visual{height:480px;position:relative;display:grid;place-items:center}.profile-photo-wrap{width:min(340px,75%);aspect-ratio: .78;position:relative;z-index:2;transform:rotate(3deg);padding:10px;border:1px solid #ffffff70;background:#ffffff12;box-shadow:0 30px 80px #10090670;border-radius:48% 48% 22px 22px;overflow:hidden}.profile-photo{width:100%;height:100%;object-fit:cover;border-radius:48% 48% 14px 14px;filter:saturate(.88)}.profile-orbit{position:absolute;border:1px solid #e5b89445;border-radius:50%;aspect-ratio:1}.orbit-one{width:430px;max-width:100%;}.orbit-two{width:510px;max-width:112%;border-style:dashed;transform:rotate(-25deg)}.floating-note{position:absolute;z-index:3;background:#f8eee5;color:#4a3025;box-shadow:0 14px 35px #130b0835;border-radius:12px}.note-top{top:65px;right:-3px;padding:13px 18px;font-size:.82rem;font-weight:700;transform:rotate(5deg)}.note-top span{color:#b97852;margin-right:8px}.note-bottom{bottom:58px;left:-5px;padding:15px 18px;display:flex;align-items:center;gap:12px;transform:rotate(-5deg)}.note-bottom strong{font-family:'Playfair Display',serif;font-size:1.8rem;color:#a76d4d}.note-bottom span{font-size:.72rem;line-height:1.4}.visual-index{position:absolute;bottom:10px;right:15px;color:#b99b88;font-size:.7rem;letter-spacing:.2em}.hero-bottom{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;color:#b99b88;font-size:.62rem;letter-spacing:.18em}.scroll-line{width:55px;height:1px;background:#b99b88}
+@media(max-width:767px){.profile-hero{padding:7.5rem 0 4rem!important;min-height:auto}.hero-inner{grid-template-columns:1fr;gap:1rem}.hero-copy{text-align:center;padding:0}.hero-summary{margin-inline:auto}.hero-actions{justify-content:center}.hero-meta{justify-content:center;margin-top:2rem}.profile-hero h1{font-size:4.4rem}.hero-visual{height:390px;margin-top:1rem}.profile-photo-wrap{width:245px}.orbit-one{width:310px}.orbit-two{width:360px}.note-top{right:2%;top:40px}.note-bottom{left:1%;bottom:35px}.hero-bottom{display:none}}
